@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name        Authentic Reader Cleaner
 // @namespace        http://blog.ameba.jp
-// @version        0.7
+// @version        0.8
 // @description        Authentic Reader の履歴データから退会者を排除する
 // @author        Ameba Blog User
 // @match        https://ameblo.jp/*
@@ -25,7 +25,7 @@ setTimeout(()=>{
 
 
 function id_check(){
-    let amebaId=document.querySelector('._5eamczd_');
+    let amebaId=document.querySelector('._uw4Sls0X');
     if(amebaId){
         UserID=amebaId.textContent; }
 
